@@ -1,3 +1,4 @@
+<<<<<<< HEAD
 # 📊 CORD-19 Data Explorer
 
 An interactive Streamlit dashboard to explore COVID-19 research metadata.  
@@ -56,3 +57,7 @@ Here’s how the CORD-19 Data Explorer looks:
 git clone https://github.com/YourUsername/YourRepoName.git
 cd YourRepoName
 ```
+=======
+# Data_Analysis_web
+Interactive Streamlit dashboard for exploring COVID-19 research trends, journals, text analysis, and author networks.
+>>>>>>> 320a58bcbef3ddd5b46992d297c073c82e4f397c
